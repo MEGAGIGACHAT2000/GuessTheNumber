@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "GuessTheNumber": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

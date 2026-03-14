@@ -1,0 +1,14 @@
+D:\konstantin\GuessTheNumber\bin\Debug\net8.0\GuessTheNumber.exe
+D:\konstantin\GuessTheNumber\bin\Debug\net8.0\GuessTheNumber.deps.json
+D:\konstantin\GuessTheNumber\bin\Debug\net8.0\GuessTheNumber.runtimeconfig.json
+D:\konstantin\GuessTheNumber\bin\Debug\net8.0\GuessTheNumber.dll
+D:\konstantin\GuessTheNumber\bin\Debug\net8.0\GuessTheNumber.pdb
+D:\konstantin\GuessTheNumber\obj\Debug\net8.0\GuessTheNumber.GeneratedMSBuildEditorConfig.editorconfig
+D:\konstantin\GuessTheNumber\obj\Debug\net8.0\GuessTheNumber.AssemblyInfoInputs.cache
+D:\konstantin\GuessTheNumber\obj\Debug\net8.0\GuessTheNumber.AssemblyInfo.cs
+D:\konstantin\GuessTheNumber\obj\Debug\net8.0\GuessTheNumber.csproj.CoreCompileInputs.cache
+D:\konstantin\GuessTheNumber\obj\Debug\net8.0\GuessTheNumber.dll
+D:\konstantin\GuessTheNumber\obj\Debug\net8.0\refint\GuessTheNumber.dll
+D:\konstantin\GuessTheNumber\obj\Debug\net8.0\GuessTheNumber.pdb
+D:\konstantin\GuessTheNumber\obj\Debug\net8.0\GuessTheNumber.genruntimeconfig.cache
+D:\konstantin\GuessTheNumber\obj\Debug\net8.0\ref\GuessTheNumber.dll
